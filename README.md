@@ -13,6 +13,7 @@ A simple and interactive **Kanban-style Task Management Board** built with **HTM
 - 🗑️ Delete tasks
 - 🎨 Clean and responsive user interface
 
+- 
 ## 🛠️ Technologies Used
 
 - HTML5
@@ -33,11 +34,12 @@ A simple and interactive **Kanban-style Task Management Board** built with **HTM
 
 <img width="1227" height="863" alt="Title" src="https://github.com/user-attachments/assets/b75b10c4-61ad-46fd-b0fe-8e2b3948c636" />
 
-### Manage Tasks Section
+
+### Task Board
 <img width="1917" height="908" alt="write" src="https://github.com/user-attachments/assets/3c6ed23a-fc29-4142-aef6-c8208d872b3f" />
 
 
+## 🌟 Final Note
 
-### Task Board
+This project was created as part of my JavaScript learning journey to strengthen my understanding of DOM manipulation, event handling, and dynamic user interfaces. Thank you for checking out this project!
 
-![Task Board](./screenshots/task-board.png)
